@@ -4,7 +4,7 @@ const LINKS = [
   { label: "GitHub", href: "https://github.com/asimar007/ZenX.git" },
   {
     label: "Download",
-    href: "https://github.com/asimar007/ZenX/releases/tag/v1.0.0",
+    href: "https://github.com/asimar007/ZenX/releases/latest",
   },
 ];
 

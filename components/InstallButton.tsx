@@ -3,7 +3,7 @@ import Image from "next/image";
 import { ArrowRight, Download } from "lucide-react";
 import { useBrowser, type BrowserName } from "@/lib/useBrowser";
 
-const DOWNLOAD_URL = "https://github.com/asimar007/ZenX/releases/tag/v1.0.0";
+const DOWNLOAD_URL = "https://github.com/asimar007/ZenX/releases/latest";
 
 const LABELS: Record<BrowserName, string> = {
   chrome: "Add to Chrome",

@@ -6,7 +6,7 @@ Marketing/landing site for **ZenX** — a browser extension that filters politic
 
 - **Live URL:** [zenx.asimsk.site](https://zenx.asimsk.site)
 - **Extension repo:** [github.com/asimar007/ZenX](https://github.com/asimar007/ZenX)
-- **Extension download:** [v1.0.0 release](https://github.com/asimar007/ZenX/releases/tag/v1.0.0)
+- **Extension download:** [latest release](https://github.com/asimar007/ZenX/releases/latest)
 - **ProductHunt:** [ZenX on ProductHunt](https://www.producthunt.com/products/zenx)
 
 ## Tech Stack

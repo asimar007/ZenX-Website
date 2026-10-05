@@ -16,7 +16,7 @@ export function Hero() {
         {/* Copy panel */}
         <div className="bg-keylime-wash rounded-xl p-7 sm:p-10.5 flex flex-col justify-center">
           <span className="self-start rounded-full bg-cream-paper text-forest-ink text-body px-3.5 py-2.25 mb-7">
-            Free &amp; open source · v1.0.0
+            Free &amp; open source · v1.1.0
           </span>
 
           <h1 className="font-serif text-forest-ink text-[44px] leading-[1.05] tracking-[-0.03em] sm:text-heading-lg xl:text-display">
