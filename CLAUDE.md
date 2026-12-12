@@ -11,7 +11,7 @@ Marketing/landing site for **ZenX** — a browser extension that filters politic
 
 ## Tech Stack
 
-- **Framework:** Next.js 16.2.1 (App Router) — read `node_modules/next/dist/docs/` before writing any Next.js code
+- **Framework:** Next.js 16.5.1 (App Router) — read `node_modules/next/dist/docs/` before writing any Next.js code
 - **Language:** TypeScript
 - **Styling:** Tailwind CSS v4
 - **UI components:** none — plain Tailwind markup. The mobile drawer is a native `<dialog>` (no Radix).
